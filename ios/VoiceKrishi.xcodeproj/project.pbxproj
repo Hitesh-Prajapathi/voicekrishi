@@ -1,0 +1,227 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BA00000000000000000000C8 /* VoiceKrishiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0000000000000000000064 /* VoiceKrishiApp.swift */; };
+		BA00000000000000000000C9 /* WorkSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0000000000000000000065 /* WorkSession.swift */; };
+		BA00000000000000000000CA /* HeadsetAudio.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0000000000000000000066 /* HeadsetAudio.swift */; };
+		BA00000000000000000000CB /* BoardClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0000000000000000000067 /* BoardClient.swift */; };
+		BA00000000000000000000CC /* WakeDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA0000000000000000000068 /* WakeDetector.swift */; };
+		BA00000000000000000000CD /* AudioFeatures.cpp in Sources */ = {isa = PBXBuildFile; fileRef = BA0000000000000000000069 /* AudioFeatures.cpp */; };
+		BA00000000000000000000CF /* Wake.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = BA000000000000000000006B /* Wake.mlmodel */; settings = {ATTRIBUTES = (CodegenDisabled, ); }; };
+		BA00000000000000000000D0 /* WakeConfig.json in Resources */ = {isa = PBXBuildFile; fileRef = BA000000000000000000006C /* WakeConfig.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		BA0000000000000000000006 /* VoiceKrishi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = VoiceKrishi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BA0000000000000000000064 /* VoiceKrishiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceKrishiApp.swift; sourceTree = "<group>"; };
+		BA0000000000000000000065 /* WorkSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkSession.swift; sourceTree = "<group>"; };
+		BA0000000000000000000066 /* HeadsetAudio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeadsetAudio.swift; sourceTree = "<group>"; };
+		BA0000000000000000000067 /* BoardClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BoardClient.swift; sourceTree = "<group>"; };
+		BA0000000000000000000068 /* WakeDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeDetector.swift; sourceTree = "<group>"; };
+		BA0000000000000000000069 /* AudioFeatures.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = AudioFeatures.cpp; sourceTree = "<group>"; };
+		BA000000000000000000006A /* AudioFeatures.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AudioFeatures.h; sourceTree = "<group>"; };
+		BA000000000000000000006B /* Wake.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; path = Wake.mlmodel; sourceTree = "<group>"; };
+		BA000000000000000000006C /* WakeConfig.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = WakeConfig.json; sourceTree = "<group>"; };
+		BA000000000000000000006D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BA0000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				BA0000000000000000000003 /* VoiceKrishi */,
+				BA0000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BA0000000000000000000003 /* VoiceKrishi */ = {
+			isa = PBXGroup;
+			children = (
+				BA0000000000000000000064 /* VoiceKrishiApp.swift */,
+				BA0000000000000000000065 /* WorkSession.swift */,
+				BA0000000000000000000066 /* HeadsetAudio.swift */,
+				BA0000000000000000000067 /* BoardClient.swift */,
+				BA0000000000000000000068 /* WakeDetector.swift */,
+				BA0000000000000000000069 /* AudioFeatures.cpp */,
+				BA000000000000000000006A /* AudioFeatures.h */,
+				BA000000000000000000006B /* Wake.mlmodel */,
+				BA000000000000000000006C /* WakeConfig.json */,
+				BA000000000000000000006D /* Info.plist */,
+			);
+			path = VoiceKrishi;
+			sourceTree = "<group>";
+		};
+		BA0000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BA0000000000000000000006 /* VoiceKrishi.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BA0000000000000000000005 /* VoiceKrishi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BA000000000000000000000C /* Build configuration list for PBXNativeTarget "VoiceKrishi" */;
+			buildPhases = (
+				BA0000000000000000000007 /* Sources */,
+				BA0000000000000000000008 /* Frameworks */,
+				BA0000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VoiceKrishi;
+			productName = VoiceKrishi;
+			productReference = BA0000000000000000000006 /* VoiceKrishi.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = BA000000000000000000000B /* Build configuration list for PBXProject "VoiceKrishi" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BA0000000000000000000002;
+			productRefGroup = BA0000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BA0000000000000000000005 /* VoiceKrishi */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BA0000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA00000000000000000000D0 /* WakeConfig.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BA0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA00000000000000000000C8 /* VoiceKrishiApp.swift in Sources */,
+				BA00000000000000000000C9 /* WorkSession.swift in Sources */,
+				BA00000000000000000000CA /* HeadsetAudio.swift in Sources */,
+				BA00000000000000000000CB /* BoardClient.swift in Sources */,
+				BA00000000000000000000CC /* WakeDetector.swift in Sources */,
+				BA00000000000000000000CD /* AudioFeatures.cpp in Sources */,
+				BA00000000000000000000CF /* Wake.mlmodel in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BA000000000000000000000D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Debug;
+		};
+		BA000000000000000000000E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++17";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+			};
+			name = Release;
+		};
+		BA000000000000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/../firmware/common";
+				INFOPLIST_FILE = VoiceKrishi/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.voicekrishi.bench;
+				PRODUCT_NAME = VoiceKrishi;
+				SWIFT_OBJC_BRIDGING_HEADER = VoiceKrishi/AudioFeatures.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BA0000000000000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/../firmware/common";
+				INFOPLIST_FILE = VoiceKrishi/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.voicekrishi.bench;
+				PRODUCT_NAME = VoiceKrishi;
+				SWIFT_OBJC_BRIDGING_HEADER = VoiceKrishi/AudioFeatures.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BA000000000000000000000B /* Build configuration list for PBXProject "VoiceKrishi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA000000000000000000000D /* Debug */,
+				BA000000000000000000000E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BA000000000000000000000C /* Build configuration list for PBXNativeTarget "VoiceKrishi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA000000000000000000000F /* Debug */,
+				BA0000000000000000000010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BA0000000000000000000001 /* Project object */;
+}

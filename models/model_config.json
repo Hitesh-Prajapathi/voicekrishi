@@ -1,0 +1,76 @@
+{
+  "command": {
+    "labels": [
+      "start",
+      "stop",
+      "other"
+    ],
+    "target_samples": 32000,
+    "hop_samples": 640,
+    "n_frames": 49,
+    "n_mels": 40,
+    "mean": -2.0401978492736816,
+    "std": 4.0581374168396,
+    "input_scale": 0.02223018929362297,
+    "input_zero_point": 3,
+    "output_scale": 0.00390625,
+    "output_zero_point": -128,
+    "model_bytes": 12272,
+    "param_count": 2347,
+    "orig_int8_acc": 0.9545454545454546,
+    "orig_parity": 1.0,
+    "silence_other_rate": 1.0,
+    "nonspeech_other_rate": 1.0,
+    "cv_int8_acc": 0.7159090909090909,
+    "cv_int8_cm": [
+      [
+        15,
+        3,
+        4
+      ],
+      [
+        1,
+        16,
+        5
+      ],
+      [
+        10,
+        2,
+        32
+      ]
+    ]
+  },
+  "wake": {
+    "labels": [
+      "wake",
+      "other"
+    ],
+    "target_samples": 19200,
+    "hop_samples": 384,
+    "n_frames": 49,
+    "n_mels": 40,
+    "mean": -1.324602484703064,
+    "std": 3.9490551948547363,
+    "input_scale": 0.022682005539536476,
+    "input_zero_point": 11,
+    "output_scale": 0.00390625,
+    "output_zero_point": -128,
+    "model_bytes": 12040,
+    "param_count": 2154,
+    "orig_int8_acc": 1.0,
+    "orig_parity": 1.0,
+    "silence_other_rate": 1.0,
+    "nonspeech_other_rate": 1.0,
+    "cv_int8_acc": 0.9772727272727273,
+    "cv_int8_cm": [
+      [
+        20,
+        2
+      ],
+      [
+        0,
+        66
+      ]
+    ]
+  }
+}

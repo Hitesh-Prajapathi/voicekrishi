@@ -1,0 +1,119 @@
+{
+  "labels": [
+    "start",
+    "stop",
+    "other"
+  ],
+  "saved_exports_known_speakers": {
+    "float": {
+      "bytes": 15428,
+      "correct": 82,
+      "count": 88,
+      "median_ms": 0.037458,
+      "p95_ms": 0.03775,
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          3,
+          3,
+          38
+        ]
+      ]
+    },
+    "int8": {
+      "bytes": 12272,
+      "correct": 82,
+      "count": 88,
+      "median_ms": 0.026125,
+      "p95_ms": 0.02775,
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          22,
+          0
+        ],
+        [
+          3,
+          3,
+          38
+        ]
+      ]
+    }
+  },
+  "tensorflow": "2.22.0",
+  "paired_group_cv": {
+    "folds": 3,
+    "epochs": 32,
+    "speaker_groups": 9,
+    "float": {
+      "fold_bytes": [
+        15428,
+        15428,
+        15428
+      ],
+      "correct": 62,
+      "count": 88,
+      "median_ms": 0.037541,
+      "p95_ms": 0.04054405,
+      "confusion": [
+        [
+          17,
+          0,
+          5
+        ],
+        [
+          3,
+          13,
+          6
+        ],
+        [
+          11,
+          1,
+          32
+        ]
+      ]
+    },
+    "int8": {
+      "fold_bytes": [
+        12272,
+        12272,
+        12272
+      ],
+      "correct": 61,
+      "count": 88,
+      "median_ms": 0.026125,
+      "p95_ms": 0.02629105,
+      "confusion": [
+        [
+          17,
+          0,
+          5
+        ],
+        [
+          3,
+          13,
+          6
+        ],
+        [
+          12,
+          1,
+          31
+        ]
+      ]
+    }
+  }
+}

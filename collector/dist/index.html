@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#154d40"><title>VoiceKrishi · Kannada recording studio</title><link rel="stylesheet" href="style.css"></head>
+<body><header><span class="logo" aria-hidden="true">◖)))</span> VoiceKrishi</header>
+<main><section id="setup"><p class="kicker">Kannada speech collection</p><h1>Teach a pump<br>to listen.</h1>
+<p>Record a few short phrases in your usual Kannada accent. Your voice will help Hitesh Kumar train and evaluate an offline irrigation controller.</p>
+<form id="setupForm"><label for="speaker">Your speaker code</label><input id="speaker" required pattern="[a-f0-9A-F]{8}" maxlength="8" autocomplete="off"><small>Keep this code for another session or device. Give each speaker their own code. <button type="button" id="newCode" class="inline">Generate new code</button></small>
+<div class="pair"><div><label for="mic">Microphone you intend to use</label><select id="mic"><option value="device">Phone or computer</option><option value="headset">Headset</option><option value="unsure">Unsure</option></select></div>
+<div><label for="scene">Surroundings</label><select id="scene"><option value="quiet">Quiet</option><option value="outdoors">Outdoors</option><option value="other_noise">Background noise</option></select></div></div>
+<label class="agree"><input id="consent" type="checkbox" required> I agree to share my recordings with Hitesh for VoiceKrishi model training and evaluation.</label>
+<p class="note">Your takes stay on this device until you send the ZIP to Hitesh. You can listen and retry. Use your own voice; avoid recording other people.</p>
+<button class="primary" type="submit">Start a session</button></form></section>
+<section id="studio" hidden><p class="kicker" id="progress"></p><progress id="bar" value="0" max="8"></progress><h1 class="studio-title">Record a phrase</h1><div class="prompt"><small>Read aloud</small><h2 id="kn" lang="kn"></h2><p id="roman"></p></div>
+<p class="hint">Tap Record, speak naturally, then tap Stop. Each take can last up to four seconds.</p>
+<button id="record" class="primary">Record</button><div id="review" hidden><audio id="player" controls></audio><div class="buttons"><button id="keep" class="primary">Keep take</button><button id="retry">Record again</button></div></div>
+<button class="inline lower" id="finish" hidden>Finish with saved takes</button></section>
+<section id="done" hidden><p class="kicker">Session complete</p><h1>Send your<br>recordings.</h1><p id="summary"></p><p>Choose Hitesh in your messaging or email app and attach the ZIP as a document. If sharing is unavailable, download it and send it manually.</p><div class="buttons"><button class="primary" id="share">Share ZIP</button><button id="download">Download ZIP</button></div><button class="inline lower" id="restart">Start another session</button></section>
+<div id="status" role="status" aria-live="polite"></div></main>
+<footer>VoiceKrishi <span>Kannada keyword spotting</span></footer>
+<script type="module" src="app.js"></script></body></html>
